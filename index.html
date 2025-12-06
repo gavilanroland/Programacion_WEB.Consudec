@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecnología de la Información</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>📚 Tecnología de la Información</h1>
+        <p class="subtitle">Aprende las herramientas esenciales de Google y Canva</p>
+    </header>
+
+    <div class="container">
+        <div class="nav-units">
+            <button class="unit-btn active" onclick="showUnit(1, event)"> 
+                <span class="unit-icon">☁️</span>
+                <span>Google Drive</span>
+            </button>
+            <button class="unit-btn" onclick="showUnit(2, event)">
+                <span class="unit-icon">📄</span>
+                <span>Google Docs</span>
+            </button>
+            <button class="unit-btn" onclick="showUnit(3, event)">
+                <span class="unit-icon">📊</span>
+                <span>Google Sheets</span>
+            </button>
+            <button class="unit-btn" onclick="showUnit(4, event)">
+                <span class="unit-icon">📝</span>
+                <span>Google Forms</span>
+            </button>
+            <button class="unit-btn" onclick="showUnit(5, event)">
+                <span class="unit-icon">🎨</span>
+                <span>Canva</span>
+            </button>
+        </div>
+
+        <div class="unit-content active" id="unit1">
+            <h2>Unidad 1: Google Drive</h2>
+            
+            <div class="section">
+                <h2>📖 Material de Estudio</h2>
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/G1qMhesHagk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <ul class="material-list">
+                    <li><strong>Concepto:</strong> Google Drive es un servicio de almacenamiento en la nube que permite guardar, sincronizar y compartir archivos.</li>
+                    <li><strong>Capacidad:</strong> 15 GB de almacenamiento gratuito compartido entre Drive, Gmail y Google Fotos.</li>
+                    <li><strong>Funciones principales:</strong> Crear carpetas, subir archivos, compartir con otros usuarios, control de permisos.</li>
+                    <li><strong>Acceso:</strong> Disponible desde cualquier dispositivo con conexión a internet.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>✏️ Actividad Práctica</h2>
+                <div class="activity">
+                    <h3>Ejercicio: Organiza tu Drive</h3>
+                    <p>Completa las siguientes tareas:</p>
+                    <ol>
+                        <li>Crea una carpeta llamada "Curso TI"</li>
+                        <li>Dentro de ella, crea 5 subcarpetas: Unidad1, Unidad2, Unidad3, Unidad4, Unidad5</li>
+                        <li>Sube un archivo de prueba en la carpeta Unidad1</li>
+                        <li>Comparte la carpeta "Curso TI" con un compañero en modo "Ver"</li>
+                        <li>Crea un acceso directo a la carpeta en tu página principal</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>📝 Evaluación</h2>
+                <form class="quiz" id="quiz1">
+                    <div class="question">
+                        <p>1. ¿Cuánto espacio de almacenamiento gratuito ofrece Google Drive?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q1" value="a"> 5 GB</label>
+                            <label><input type="radio" name="q1" value="b"> 15 GB</label>
+                            <label><input type="radio" name="q1" value="c"> 25 GB</label>
+                            <label><input type="radio" name="q1" value="d"> 50 GB</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>2. ¿Qué permiso permite editar archivos compartidos?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q2" value="a"> Ver</label>
+                            <label><input type="radio" name="q2" value="b"> Comentar</label>
+                            <label><input type="radio" name="q2" value="c"> Editar</label>
+                            <label><input type="radio" name="q2" value="d"> Descargar</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>3. ¿Cuál es la ventaja principal del almacenamiento en la nube?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q3" value="a"> Ocupa menos espacio en el disco</label>
+                            <label><input type="radio" name="q3" value="b"> Acceso desde cualquier dispositivo</label>
+                            <label><input type="radio" name="q3" value="c"> Es más rápido</label>
+                            <label><input type="radio" name="q3" value="d"> No necesita internet</label>
+                        </div>
+                    </div>
+                    <button type="button" class="btn" onclick="checkQuiz(1)">Enviar Respuestas</button>
+                    <div class="result" id="result1"></div>
+                </form>
+            </div>
+        </div>
+
+        <div class="unit-content" id="unit2">
+            <h2>Unidad 2: Google Docs</h2>
+            
+            <div class="section">
+                <h2>📖 Material de Estudio</h2>
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/eRqUE6IHTEA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <ul class="material-list">
+                    <li><strong>Definición:</strong> Procesador de texto en línea que permite crear y editar documentos colaborativamente.</li>
+                    <li><strong>Formatos:</strong> Texto, párrafos, listas, tablas, imágenes, enlaces.</li>
+                    <li><strong>Colaboración:</strong> Edición simultánea en tiempo real con múltiples usuarios.</li>
+                    <li><strong>Herramientas:</strong> Corrector ortográfico, control de cambios, comentarios, sugerencias.</li>
+                    <li><strong>Exportación:</strong> PDF, Word, texto plano, HTML.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>✏️ Actividad Práctica</h2>
+                <div class="activity">
+                    <h3>Ejercicio: Crea un documento colaborativo</h3>
+                    <p>Realiza lo siguiente:</p>
+                    <ol>
+                        <li>Crea un nuevo documento de Google Docs</li>
+                        <li>Aplica formato de título, subtítulo y párrafo</li>
+                        <li>Inserta una tabla de 3x3</li>
+                        <li>Agrega una imagen desde internet</li>
+                        <li>Crea una lista numerada y una con viñetas</li>
+                        <li>Deja un comentario en una sección del texto</li>
+                        <li>Comparte el documento con permiso de edición</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>📝 Evaluación</h2>
+                <form class="quiz" id="quiz2">
+                    <div class="question">
+                        <p>1. ¿Qué permite la función de "Sugerencias" en Google Docs?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q1" value="a"> Eliminar texto automáticamente</label>
+                            <label><input type="radio" name="q1" value="b"> Proponer cambios sin modificar el original</label>
+                            <label><input type="radio" name="q1" value="c"> Agregar imágenes</label>
+                            <label><input type="radio" name="q1" value="d"> Cambiar el idioma</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>2. ¿Qué atajo de teclado permite copiar texto?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q2" value="a"> Ctrl + X</label>
+                            <label><input type="radio" name="q2" value="b"> Ctrl + C</label>
+                            <label><input type="radio" name="q2" value="c"> Ctrl + V</label>
+                            <label><input type="radio" name="q2" value="d"> Ctrl + Z</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>3. ¿En qué formato NO se puede exportar un documento de Google Docs?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q3" value="a"> PDF</label>
+                            <label><input type="radio" name="q3" value="b"> Word (.docx)</label>
+                            <label><input type="radio" name="q3" value="c"> Excel (.xlsx)</label>
+                            <label><input type="radio" name="q3" value="d"> Texto plano (.txt)</label>
+                        </div>
+                    </div>
+                    <button type="button" class="btn" onclick="checkQuiz(2)">Enviar Respuestas</button>
+                    <div class="result" id="result2"></div>
+                </form>
+            </div>
+        </div>
+
+        <div class="unit-content" id="unit3">
+            <h2>Unidad 3: Google Sheets</h2>
+            
+            <div class="section">
+                <h2>📖 Material de Estudio</h2>
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/FIkZ1sPmKNw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <ul class="material-list">
+                    <li><strong>Función:</strong> Hoja de cálculo en línea para organizar, analizar y visualizar datos.</li>
+                    <li><strong>Fórmulas básicas:</strong> =SUMA(), =PROMEDIO(), =CONTAR(), =MAX(), =MIN()</li>
+                    <li><strong>Referencias:</strong> Celdas (A1), rangos (A1:B10), absolutas ($A$1)</li>
+                    <li><strong>Gráficos:</strong> Columnas, barras, líneas, circular, dispersión.</li>
+                    <li><strong>Funciones avanzadas:</strong> Filtros, ordenamiento, formato condicional, validación de datos.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>✏️ Actividad Práctica</h2>
+                <div class="activity">
+                    <h3>Ejercicio: Control de gastos mensuales</h3>
+                    <p>Crea una hoja de cálculo con:</p>
+                    <ol>
+                        <li>Columnas: Fecha, Categoría, Descripción, Monto</li>
+                        <li>Ingresa 10 gastos de ejemplo</li>
+                        <li>Usa la fórmula =SUMA() para calcular el total</li>
+                        <li>Calcula el promedio de gastos con =PROMEDIO()</li>
+                        <li>Encuentra el gasto máximo con =MAX()</li>
+                        <li>Crea un gráfico circular de gastos por categoría</li>
+                        <li>Aplica formato condicional para gastos mayores a $100</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>📝 Evaluación</h2>
+                <form class="quiz" id="quiz3">
+                    <div class="question">
+                        <p>1. ¿Qué fórmula calcula el promedio de las celdas A1 a A10?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q1" value="a"> =SUMA(A1:A10)</label>
+                            <label><input type="radio" name="q1" value="b"> =PROMEDIO(A1:A10)</label>
+                            <label><input type="radio" name="q1" value="c"> =CONTAR(A1:A10)</label>
+                            <label><input type="radio" name="q1" value="d"> =MEDIA(A1:A10)</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>2. ¿Qué símbolo se usa para referencias absolutas?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q2" value="a"> @</label>
+                            <label><input type="radio" name="q2" value="b"> #</label>
+                            <label><input type="radio" name="q2" value="c"> $</label>
+                            <label><input type="radio" name="q2" value="d"> &</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>3. ¿Cuál NO es un tipo de gráfico en Google Sheets?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q3" value="a"> Circular</label>
+                            <label><input type="radio" name="q3" value="b"> Columnas</label>
+                            <label><input type="radio" name="q3" value="c"> Pirámide</label>
+                            <label><input type="radio" name="q3" value="d"> Líneas</label>
+                        </div>
+                    </div>
+                    <button type="button" class="btn" onclick="checkQuiz(3)">Enviar Respuestas</button>
+                    <div class="result" id="result3"></div>
+                </form>
+            </div>
+        </div>
+
+        <div class="unit-content" id="unit4">
+            <h2>Unidad 4: Google Forms</h2>
+            
+            <div class="section">
+                <h2>📖 Material de Estudio</h2>
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/9FKz8QfW4K0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <ul class="material-list">
+                    <li><strong>Propósito:</strong> Crear encuestas, cuestionarios y formularios de recopilación de datos.</li>
+                    <li><strong>Tipos de preguntas:</strong> Respuesta corta, párrafo, opción múltiple, casillas, lista desplegable, escala lineal.</li>
+                    <li><strong>Validación:</strong> Campos obligatorios, formatos específicos (email, número, URL).</li>
+                    <li><strong>Personalización:</strong> Temas, imágenes, colores, lógica de salto.</li>
+                    <li><strong>Resultados:</strong> Visualización automática en gráficos y exportación a Sheets.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>✏️ Actividad Práctica</h2>
+                <div class="activity">
+                    <h3>Ejercicio: Encuesta de satisfacción</h3>
+                    <p>Crea un formulario que incluya:</p>
+                    <ol>
+                        <li>Título: "Encuesta de Satisfacción del Curso"</li>
+                        <li>Pregunta de respuesta corta: Nombre (obligatorio)</li>
+                        <li>Pregunta de email (con validación)</li>
+                        <li>Opción múltiple: Calificación del curso (1-5 estrellas)</li>
+                        <li>Casillas de verificación: Temas que más te gustaron</li>
+                        <li>Párrafo: Comentarios y sugerencias</li>
+                        <li>Escala lineal: ¿Recomendarías el curso? (1-10)</li>
+                        <li>Configura un mensaje de confirmación personalizado</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>📝 Evaluación</h2>
+                <form class="quiz" id="quiz4">
+                    <div class="question">
+                        <p>1. ¿Dónde se guardan automáticamente las respuestas de un formulario?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q1" value="a"> Google Docs</label>
+                            <label><input type="radio" name="q1" value="b"> Google Sheets</label>
+                            <label><input type="radio" name="q1" value="c"> Google Drive</label>
+                            <label><input type="radio" name="q1" value="d"> Gmail</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>2. ¿Qué tipo de pregunta permite seleccionar múltiples opciones?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q2" value="a"> Opción múltiple</label>
+                            <label><input type="radio" name="q2" value="b"> Casillas de verificación</label>
+                            <label><input type="radio" name="q2" value="c"> Lista desplegable</label>
+                            <label><input type="radio" name="q2" value="d"> Respuesta corta</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>3. ¿Qué permite la "lógica de salto" en Google Forms?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q3" value="a"> Eliminar respuestas</label>
+                            <label><input type="radio" name="q3" value="b"> Dirigir a secciones según respuestas</label>
+                            <label><input type="radio" name="q3" value="c"> Cambiar el color del formulario</label>
+                            <label><input type="radio" name="q3" value="d"> Enviar emails automáticos</label>
+                        </div>
+                    </div>
+                    <button type="button" class="btn" onclick="checkQuiz(4)">Enviar Respuestas</button>
+                    <div class="result" id="result4"></div>
+                </form>
+            </div>
+        </div>
+
+        <div class="unit-content" id="unit5">
+            <h2>Unidad 5: Canva</h2>
+            
+            <div class="section">
+                <h2>📖 Material de Estudio</h2>
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/sJxmKqv88s8" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <ul class="material-list">
+                    <li><strong>Plataforma:</strong> Herramienta de diseño gráfico en línea para crear contenido visual profesional.</li>
+                    <li><strong>Plantillas:</strong> Miles de diseños predefinidos para redes sociales, presentaciones, pósters, infografías.</li>
+                    <li><strong>Elementos:</strong> Fotos, ilustraciones, iconos, formas, líneas, gráficos.</li>
+                    <li><strong>Texto:</strong> Fuentes variadas, efectos, alineación, espaciado.</li>
+                    <li><strong>Colaboración:</strong> Trabajo en equipo, comentarios, carpetas compartidas.</li>
+                    <li><strong>Exportación:</strong> PNG, JPG, PDF, MP4 (videos), GIF.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>✏️ Actividad Práctica</h2>
+                <div class="activity">
+                    <h3>Ejercicio: Infografía educativa</h3>
+                    <p>Diseña una infografía sobre uno de los temas del curso:</p>
+                    <ol>
+                        <li>Elige una plantilla de infografía</li>
+                        <li>Personaliza el título y subtítulo</li>
+                        <li>Agrega al menos 5 secciones con información</li>
+                        <li>Utiliza iconos relevantes</li>
+                        <li>Inserta un gráfico o diagrama</li>
+                        <li>Aplica una paleta de colores coherente</li>
+                        <li>Descarga en formato PNG de alta calidad</li>
+                        <li>Comparte el diseño con tu profesor</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>📝 Evaluación</h2>
+                <form class="quiz" id="quiz5">
+                    <div class="question">
+                        <p>1. ¿Qué es Canva principalmente?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q1" value="a"> Editor de video</label>
+                            <label><input type="radio" name="q1" value="b"> Herramienta de diseño gráfico</label>
+                            <label><input type="radio" name="q1" value="c"> Red social</label>
+                            <label><input type="radio" name="q1" value="d"> Procesador de texto</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>2. ¿Qué formato es mejor para imágenes con transparencia?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q2" value="a"> JPG</label>
+                            <label><input type="radio" name="q2" value="b"> PNG</label>
+                            <label><input type="radio" name="q2" value="c"> PDF</label>
+                            <label><input type="radio" name="q2" value="d"> MP4</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <p>3. ¿Qué NO puedes crear con Canva?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q3" value="a"> Presentaciones</label>
+                            <label><input type="radio" name="q3" value="b"> Hojas de cálculo</label>
+                            <label><input type="radio" name="q3" value="c"> Infografías</label>
+                            <label><input type="radio" name="q3" value="d"> Pósters</label>
+                        </div>
+                    </div>
+                    <button type="button" class="btn" onclick="checkQuiz(5)">Enviar Respuestas</button>
+                    <div class="result" id="result5"></div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
